@@ -1,0 +1,7 @@
+<h2>Register</h2>
+<form #regForm="ngForm" (ngSubmit)="onSubmit()">
+  <input name="full_name" [(ngModel)]="user.full_name" placeholder="Full Name" required><br>
+  <input name="email" [(ngModel)]="user.email" placeholder="Email" required><br>
+  <input name="password" [(ngModel)]="user.password" placeholder="Password" type="password" required><br>
+  <button type="submit">Register</button>
+</form>
